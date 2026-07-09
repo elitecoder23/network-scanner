@@ -1,0 +1,4 @@
+[project]
+name = "Network scanner"
+description = "Find what ports are open, what services are on those ports, and what CVEs are there"
+version = "0.1.0"
